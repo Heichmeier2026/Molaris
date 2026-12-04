@@ -1,0 +1,6 @@
+{
+  "name": "Molaris - Dilution & Concentration Calculator",
+  "description": "Precision laboratory calculator for chemical concentrations, C1V1 = C2V2 stock solution dilutions, serial dilution series, and molar mass recipe prep.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
